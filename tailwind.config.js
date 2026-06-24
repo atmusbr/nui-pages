@@ -11,7 +11,8 @@ export default {
         to: "rgb(var(--to))",
       },
       boxShadow: {
-        image: "0 0 3rem rgba(0, 0, 0, .5), 0 0 6rem rgba(255, 255, 255, .1), 0 1.5rem 3rem -.75rem rgba(0, 0, 0, .5)",
+        image:
+          "0 0 3rem rgba(0, 0, 0, .5), 0 0 6rem rgba(255, 255, 255, .1), 0 1.5rem 3rem -.75rem rgba(0, 0, 0, .5)",
       },
     },
   },

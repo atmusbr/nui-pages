@@ -56,7 +56,8 @@ onUnmounted(() => document.removeEventListener("mousemove", onMouseMove));
           class="max-w-full max-h-full object-contain transform-gpu transition-transform duration-100 ease-out rounded-lg shadow-image"
           :style="{
             'transform-style': 'preserve-3d',
-            transform: 'perspective(312.5rem) rotateY(var(--rotateX)) rotateX(var(--rotateY))',
+            transform:
+              'perspective(312.5rem) rotateY(var(--rotateX)) rotateX(var(--rotateY))',
           }"
         />
       </div>
