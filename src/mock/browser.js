@@ -16,8 +16,8 @@ import isBrowser from "@utils/isBrowser";
 
 if (import.meta.env.DEV && isBrowser()) {
   const RESOURCE = "pages";
-  const BACKGROUND_URL = "https://atmusbr.github.io/background-blur.jpg";
-  const FAVICON_URL = "https://atmusbr.github.io/favicon.png";
+  const BACKGROUND_URL = "https://cdn.atmus.dev.br/background-blur.jpg";
+  const FAVICON_URL = "https://cdn.atmus.dev.br/favicon.png";
   // Imagem de exemplo exibida no viewer ao abrir.
   const SAMPLE_IMAGE =
     "https://placehold.co/600x400/EEE/31343C?font=montserrat&text=Montserrat";
